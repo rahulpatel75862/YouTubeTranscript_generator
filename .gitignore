@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+transcript_dir/
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Editor settings
+.vscode/
+.idea/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
